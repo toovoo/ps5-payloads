@@ -1,0 +1,27 @@
+{
+  "name": "Tu's Custom Payloads",
+  "sources": [
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "kstuff.elf",
+      "filename": "kstuff-ng.elf",
+      "include_prereleases": true,
+      "description": "Next-gen kstuff kernel payload by EchoStretch",
+      "author": "EchoStretch",
+      "category": "System & Jailbreak"
+    },
+    {
+      "id": "gdbsrv",
+      "name": "gdbsrv",
+      "repo": "ps5-payload-dev/gdbsrv",
+      "asset": "gdbsrv-ps5.elf",
+      "filename": "gdbsrv-ps5.elf",
+      "include_prereleases": false,
+      "description": "A simple GDB server for jailbroken PS4s and PS5s",
+      "author": "ps5-payload-dev",
+      "category": "System & Jailbreak"
+    }
+  ]
+}
