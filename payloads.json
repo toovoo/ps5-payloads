@@ -29,8 +29,8 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "version": "v1.02",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "version": "v1.03",
       "description": "Next-gen kstuff kernel payload by EchoStretch",
       "author": "EchoStretch",
       "category": "System & Jailbreak"
