@@ -55,6 +55,16 @@
       "description": "A simple GDB server for jailbroken PS4s and PS5s",
       "author": "ps5-payload-dev",
       "category": "System & Jailbreak"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "version": "v0.9",
+      "description": "Frame-gen for PS5",
+      "author": "Swordpdf",
+      "category": "System & Jailbreak"
     }
   ]
 }
